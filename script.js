@@ -202,7 +202,7 @@ function downloadResume() {
   const link = document.createElement("a");
   
   // Point it to your actual PDF file in the assets folder
-  link.href = "assets/resume-updated-v1.pdf"; 
+  link.href = "assets/resume-updated-v2.pdf"; 
   
   // 👇 THIS is what forces the download name
   link.download = "Rohan_Jarkal_DevOps_Resume.pdf"; 
